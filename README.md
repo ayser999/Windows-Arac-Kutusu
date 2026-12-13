@@ -1,4 +1,4 @@
-Araç Kutusu 2.11 neler yapıyor
+Araç Kutusu 2.12 neler yapıyor
 
 Disk Analizi
 
