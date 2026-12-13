@@ -42,6 +42,7 @@ Görünüm ve Gizlilik: dosya uzantısı, gizli dosyalar, karanlık tema, kamera
 Kayıt Defteri Ayarları: klasik sağ tık menüsü ve saatte saniye; ikisi de geri alınabilir.
 DNS ve Proxy / VPN: Cloudflare, Google ya da otomatik DNS; proxy aç/kapat.
 Kurcalama Koruması: Windows Güvenliği'ndeki ilgili sayfayı açar.
+Görev çubuğuna "Saat, saniye, Tarih ve Gün"'ü ekle kaldır butonu ekledim.
 
 Güvenlik ve kurulum
 
