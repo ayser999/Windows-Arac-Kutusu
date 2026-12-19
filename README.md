@@ -1,56 +1,44 @@
-Araç Kutusu 2.13 neler yapıyor
+Araç Kutusu v15 — Windows 11 bakım programı. Üstte 7 ana menü, solda alt menüler, sağda çalışma alanı var. Aşağıdakileri Linux'ta ekran görüntüleriyle denedim, gerçek Windows'ta denemedim.
 
-Disk Analizi
+Bilgisayar Kontrolü
 
-Seçtiğin sürücüyü ya da kullanıcı klasörünü tarar, dosyaları gruplar halinde gösterir: Belgeler, Videolar, Resimler, Müzik, ZIP/RAR/7-Zip/TAR, Kurulum Dosyaları, ISO ve Geçici Dosyalar.
-Belgeler türe göre ayrılır: PDF, Word, Excel, PowerPoint, metin ve e-kitap.
-Listede "Tümünü Seç" vardır, sütunlara tıklayarak sıralarsın (Boyut'a ilk tıklamada büyükten küçüğe).
-Seçtiklerini tek onayla Çöp Kutusu'na gönderir veya klasörde gösterir.
-Sistem, program ve gizli dosyalar hiç listelenmez.
+Disklerin doluluk çubukları, RAM durumu ve bilgisayarın ne kadar süredir açık olduğu görünür.
 
-Temizlik
+Sistem Temizleyicisi
 
-Kullanıcı Temp, Windows Temp, Çöp Kutusu, Windows Update önbelleği, Windows.old, tarayıcı önbelleği, küçük resim önbelleği, hata raporları ve DirectX önbelleği.
-Boyutlar sekmeyi açınca kendiliğinden hesaplanır. Temizlenecek bir şey yoksa satır görünmez.
-"TEMP ve Çöp Kutusunu Boşalt" tek tuşluk kısayoldur.
-DISM temizliği ayrı ve yavaştır; "Tümünü Seç"e dahil değildir.
+Genel Temizlik: Temp, çöp kutusu, eski Windows güncelleme dosyaları ve Windows.old temizliği; boyutlar kendiliğinden gelir.
+Disk Analizi: dosyaları türüne göre gruplar (videolar, resimler, belgeler); Windows ve Windows.old'un kapladığı yeri gösterir.
+Yinelenen Dosyalar: kopyaları bulur, her gruptan birini korur.
+Kayıt Defteri Temizleyicisi: bozuk kayıtları bulur ve silmeden önce yedek alır.
+Sistem Hafifletme: gereksiz Windows arka plan özelliklerini kapatır.
+Akıllı Dosya Düzenleyici.
 
-Yinelenen Dosyalar
+Sistem Optimizasyonu
 
-Aynı içerikli büyük dosyaları bulur. Her gruptan biri korunur, kalanlar önceden işaretli gelir.
+Sistem İyileştirici, Disk İyileştirici, Disk Onarımı.
+Başlangıç Yöneticisi: her programın yanında ON/OFF düğmesi var; program ekleyebilir, yönetici yetkisiyle kaldırabilirsiniz.
+Windows Araçları: hızlı Windows kısayolları, klasik sağ tık menüsü ve görev çubuğunda saniye, tarih, gün gösterimi.
 
-Başlangıç Programları
+Gizlilik Koruyucusu
 
-Açılışta çalışanları listeler. Kapatabilir, açabilir, yeni program ekleyebilir ve yönetici yetkisiyle kaldırabilirsin. Kaldırmadan önce yedek alır.
+Gizlilik Temizleyici (iz silme), Disk Silici, Dosya Parçalayıcı (geri getirilemez silme), Parola Oluşturucu.
+Görünüm ve Gizlilik, Klasör ve Dosya Gizleyici.
+
+Güvenlik ve Ağ
+
+Defender Anahtarı, Güvenlik Duvarı, Windows Update'i duraklatma, DNS ve Proxy, Kurcalama Koruması uyarısı.
+
+Araçlar
+
+Bellek İyileştirici, Otomatik Kapatma, Veri Kurtarma, Resim Düzenleyici, Hatırlatıcı ve Not.
 
 Program Kaldır
 
-Son 5 günde kurulanlar kırmızı etiketle en üstte görünür.
-Program boyutu simgenin altında yazar.
-Normal kaldırma ve "Derinlemesine Sil" vardır. Derinlemesine silme artık klasör ve kayıt defteri kalıntılarını da bulur; kayıt yedeği Belgeler\Araç Kutusu Yedekleri'ne alınır.
+Programları boyutlarıyla listeler, son 5 günde kurulanları kırmızı gösterir. "Derinlemesine sil" artık dosya ve kayıt kalıntılarını da temizler.
 
-Diğer Araçlar
+Genel
 
-İz Silici: tarayıcı geçmişini ve çerezleri temizler; yer imlerine dokunmaz.
-Dosya Yok Edici: dosyanın üzerine veri yazıp geri getirilemez şekilde siler.
-Windows Araçları: ağ bilgisi, disk birleştirici, hizmetler, sistem bilgisi gibi kısayollar.
-Akıllı Dosya Düzenleyici: seçtiğin klasörü türe, uzantıya, tarihe ya da boyuta göre alt klasörlere ayırır. Önce önizleme gösterir, son işlem geri alınabilir.
-Defender Anahtarı: gerçek zamanlı korumayı kapatır ve açar.
-Güvenlik Duvarı: profilleri açıp kapatır, bir programın internetini keser, port açıp kapatır.
-Windows Update: güncellemeleri 1–35 gün duraklatır, devam ettirir.
-Görünüm ve Gizlilik: dosya uzantısı, gizli dosyalar, karanlık tema, kamera ve mikrofon.
-Kayıt Defteri Ayarları: klasik sağ tık menüsü ve saatte saniye; ikisi de geri alınabilir.
-DNS ve Proxy / VPN: Cloudflare, Google ya da otomatik DNS; proxy aç/kapat.
-Kurcalama Koruması: Windows Güvenliği'ndeki ilgili sayfayı açar.
-Görev çubuğuna "Saat, saniye, Tarih ve Gün"'ü ekle kaldır butonu ekledim.
-
-Güvenlik ve kurulum
-
-Windows klasörleri, Program Files, AppData, sürücüler, e-posta arşivleri, parola kasaları ve sertifikalar taranmaz, silinmez.
-Kısayol ve bağlantı klasörlerinin içine girilmez.
-Kurulum sessizdir. .NET 4.8 varsa atlar, bitince kırmızı "Kurulum Tamamlandı" penceresi 3 saniye sonra kapanır. Eski Temizlikçi sürümünü kaldırır.
-
-Bilmen gerekenler
-
-Windows'ta gerçek denemeyi ben yapamadım; özellikle Defender, güvenlik duvarı, DNS ve Güncelleme araçlarını ilk kullanımda kontrol et.
-İmzasız program olduğu için SmartScreen ve antivirüs uyarısı verebilir.
+Sağ üstte gündüz/gece (açık/koyu tema) anahtarı var.
+Tablolarda sütun başlığına tıklayınca sıralama yapılır.
+Silme işlemleri toplu ve tek onayla yapılır. Windows'un çalışmasını bozacak sistem dosyaları listelenmez.
+Kurulum sessizdir ve sonunda kırmızı "Kurulum Tamamlandı" popup'ı 3 saniye sonra kapanır.
